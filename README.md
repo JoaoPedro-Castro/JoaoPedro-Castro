@@ -6,24 +6,20 @@
 # João Pedro de Castro
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Estudante+de+ADS+na+SPTech;Desenvolvimento+de+Software;Banco+de+Dados+e+Cloud+Computing;Sempre+aprendendo+novas+tecnologias" />
-
 </div>
 
 ## 💻 Sobre mim
 
 <img align="right" width="180" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" />
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas na SPTech School.
-- 💻 Estudando desenvolvimento de software.
-- 🗄️ Interesse em banco de dados e back-end.
+- 🎓 Análise e Desenvolvimento de Sistemas na SPTech School.
+- 💻 Desenvolvimento de software.
 - ☁️ Explorando tecnologias de Cloud Computing.
 - 🚀 Desenvolvendo projetos acadêmicos e pessoais.
 - 📚 Em constante aprendizado e evolução.
 
 <br clear="both">
-
 ---
-
 ## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
