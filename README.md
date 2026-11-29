@@ -20,7 +20,7 @@
 
 <br clear="both">
 ---
-## 🛠️ Tecnologias e ferramentas
+Tecnologias e ferramentas
 
 <div align="center">
 
