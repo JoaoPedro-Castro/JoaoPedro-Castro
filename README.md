@@ -48,29 +48,14 @@
 
 </div>
 
----
-
-
-## 📈 Gráfico de atividades
-
-<div align="center">
-
-<a href="https://github.com/JoaoPedro-Castro">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPedro-Castro&theme=github-dark&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&area_color=9333ea&hide_border=true&custom_title=Minhas%20atividades%20no%20GitHub" />
-</a>
-
-</div>
-
----
-
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 - [Pluma](https://github.com/Pluma-Co/Pluma)
 - [AquaTech](https://github.com/JoaoPedro-Castro/Atividade-AquaTech)
 
 ---
 
-## 🐍 Minhas contribuições
+## Minhas contribuições
 
 <div align="center">
 
@@ -99,9 +84,7 @@
 </div>
 
 <div align="center">
-
 **Transformando conhecimento em código. 💜**
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
