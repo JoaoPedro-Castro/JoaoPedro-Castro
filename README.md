@@ -50,13 +50,17 @@
 
 ---
 
+
 ## 📈 Gráfico de atividades
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPedro-Castro&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&hide_border=true" />
+<a href="https://github.com/JoaoPedro-Castro">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPedro-Castro&theme=github-dark&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&area_color=9333ea&hide_border=true&custom_title=Minhas%20atividades%20no%20GitHub" />
+</a>
 
 </div>
+
 
 ---
 
