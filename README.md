@@ -28,22 +28,6 @@ Tecnologias e ferramentas
 
 </div>
 
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JoaoPedro-Castro&show_icons=true&theme=tokyonight&hide_border=true&title_color=C084FC&icon_color=C084FC&bg_color=0D1117&locale=pt-br" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPedro-Castro&layout=compact&theme=tokyonight&hide_border=true&title_color=C084FC&bg_color=0D1117&locale=pt-br" />
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=JoaoPedro-Castro&theme=tokyonight&hide_border=true&background=0D1117&ring=C084FC&fire=C084FC&currStreakLabel=C084FC&locale=pt_BR" />
-
-</div>
-
 ## Projetos em destaque
 
 - [Pluma](https://github.com/Pluma-Co/Pluma)
